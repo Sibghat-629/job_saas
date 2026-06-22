@@ -1,0 +1,11 @@
+.venv/
+.env
+.next/
+node_modules/
+__pycache__/
+*.pyc
+*.db
+backend/jobs.db
+backend/candidates.db
+backend/pipeline.db
+.pytest_cache/
